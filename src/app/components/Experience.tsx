@@ -8,13 +8,14 @@ export function Experience() {
 
   const experiences = [
     {
-      role: 'Cadet',
-      organization: 'NCC',
-      period: '2024 –– Present',
+      role: 'Under Officer & College Coordinator',
+      organization: 'National Cadet Corps (NCC)',
+      period: '2024 – Present',
       responsibilities: [
-        'Participated in National Camps for Leadership, Trekking, and Rafting',
-        'Completed rigorous fitness drills, building endurance and resilience.',
-        'Trained in teamwork & discipline earning multiple certifications and badges',
+        'Promoted from Cadet to Under Officer within two years and appointed College Coordinator.',
+        'Participated in national camps focused on leadership, trekking, and rafting.',
+        'Built endurance and resilience through rigorous physical training.',
+        'Strengthened teamwork and discipline while earning multiple certifications and badges.',
       ],
     },
     {
