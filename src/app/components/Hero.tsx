@@ -47,9 +47,9 @@ export function Hero() {
     if (!canUpgradeToWebGL()) return;
     let active = true;
     const frame = requestAnimationFrame(() => {
-      import('./PhoenixScene')
-        .then(({ PhoenixScene }) => {
-          if (active) setScene(() => PhoenixScene);
+      import('./JarvisScene')
+        .then(({ JarvisScene }) => {
+          if (active) setScene(() => JarvisScene);
         })
         .catch(() => setScene(null));
     });
@@ -68,13 +68,19 @@ export function Hero() {
   return (
     <div ref={stageRef} className="hero-stage">
       <section className="hero sticky top-0 isolate min-h-[100svh] h-[100svh] overflow-hidden px-6 pb-16 pt-8 md:px-12">
+        <img
+          src={asciiPortrait}
+          alt=""
+          fetchpriority="high"
+          className="hero-ascii-bg"
+          style={{ opacity: sceneReady ? 0.44 : 0.72 }}
+        />
         <motion.figure
           className="hero-portrait"
           data-scene-ready={sceneReady}
           style={{ rotateY: reducedMotion ? 0 : posterRotateY, rotateX: reducedMotion ? 0 : posterRotateX }}
-          aria-label="ASCII art portrait of Sumit Mintri"
+          aria-label="Jarvis 3D core centerpiece"
         >
-          <img src={asciiPortrait} alt="" fetchpriority="high" style={{ opacity: sceneReady ? 0.52 : 1 }} />
           <motion.div
             className="hero-css-crest"
             style={{ rotateY: reducedMotion ? 0 : crestRotateY, rotateX: reducedMotion ? 0 : crestRotateX, opacity: sceneReady ? 0 : 1 }}
@@ -95,7 +101,7 @@ export function Hero() {
               />
             </div>
           )}
-          <figcaption>SCROLL STUDY / THREE.JS + CSS FALLBACK</figcaption>
+          <figcaption>JARVIS CORE // THREE.JS + CSS FALLBACK</figcaption>
         </motion.figure>
 
         <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-between">
@@ -119,7 +125,7 @@ export function Hero() {
                 Computer science student turning complex ideas into thoughtful digital products, useful systems, and better ways of working.
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-5">
-                <a href="#projects" className="inline-flex items-center gap-3 rounded-full bg-accent px-5 py-3 text-sm font-medium text-[#17130b] transition-transform hover:-translate-y-0.5">
+                <a href="#projects" className="inline-flex items-center gap-3 rounded-full bg-accent px-5 py-3 text-sm font-medium text-[#070709] transition-transform hover:-translate-y-0.5 hover:shadow-[0_0_24px_rgba(226,232,240,0.28)]">
                   Explore selected work <ArrowDownRight size={16} />
                 </a>
                 <a href="#about" className="text-sm text-muted-foreground underline decoration-border underline-offset-4 transition-colors hover:text-foreground">A little about me</a>
